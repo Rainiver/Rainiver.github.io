@@ -157,6 +157,82 @@
     .skill-card-inner:hover .skill-name {
       color: #2563eb;
     }
+    .showcase-card {
+      border: 1px solid #dedee7;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 14px 38px rgba(24, 22, 41, 0.07);
+    }
+
+    .showcase-content {
+      padding: clamp(1.375rem, 4.5vw, 3.5rem);
+    }
+
+    .showcase-kicker {
+      margin-bottom: .8rem;
+      color: #534b86;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .research-header {
+      background: linear-gradient(115deg, #f4f1ff, #fbf9ff);
+    }
+
+    .showcase-figure {
+      margin: 0;
+      padding: clamp(.8rem, 3vw, 2rem) clamp(1rem, 4.5vw, 3.5rem);
+      border-top: 1px solid #eae7f3;
+    }
+
+    .showcase-figure a {
+      display: block;
+      border: 1px solid #e6e4ed;
+      border-radius: .85rem;
+      padding: clamp(.35rem, 1.3vw, .85rem);
+    }
+
+    .showcase-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .showcase-figure figcaption {
+      margin-top: .85rem;
+      color: #4b5563;
+      font-size: .875rem;
+    }
+
+    .showcase-link {
+      display: inline-flex;
+      align-items: center;
+      padding: .65rem .95rem;
+      border: 1px solid #c9c3e0;
+      border-radius: .55rem;
+      color: #37305b;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .showcase-link:hover { background: #ece8fa; }
+    .showcase-link.primary { background: #382b65; border-color: #382b65; color: #fff; }
+    .showcase-link.primary:hover { background: #4e3c87; }
+    .showcase-link:focus-visible, .showcase-figure a:focus-visible {
+      outline: 2px solid #473583;
+      outline-offset: 4px;
+    }
+
+    .experience-card {
+      background: #f3f6fa;
+      border-color: #dce4ee;
+    }
+
+    .experience-card .showcase-kicker { color: #344c67; }
+
   </style>
 </head>
 
@@ -171,6 +247,7 @@
         <div class="hidden md:flex space-x-8">
           <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors">About</a>
           <a href="#skills" class="text-gray-600 hover:text-gray-900 transition-colors">Skills</a>
+          <a href="#work" class="text-gray-600 hover:text-gray-900 transition-colors">Work</a>
           <a href="#projects" class="text-gray-600 hover:text-gray-900 transition-colors">Projects</a>
           <a href="#photography" class="text-gray-600 hover:text-gray-900 transition-colors">Photography</a>
           <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors">Contact</a>
@@ -181,6 +258,7 @@
           <div class="px-6 py-4 space-y-4">
             <a href="#about" class="block text-gray-600 hover:text-gray-900 transition-colors">About</a>
             <a href="#skills" class="block text-gray-600 hover:text-gray-900 transition-colors">Skills</a>
+            <a href="#work" class="block text-gray-600 hover:text-gray-900 transition-colors">Work</a>
             <a href="#projects" class="block text-gray-600 hover:text-gray-900 transition-colors">Projects</a>
             <a href="#photography" class="block text-gray-600 hover:text-gray-900 transition-colors">Photography</a>
             <a href="#contact" class="block text-gray-600 hover:text-gray-900 transition-colors">Contact</a>
@@ -285,6 +363,20 @@
       </div>
     </section>
 
+    <section id="work" class="py-16 px-6 md:px-16 bg-white scroll-mt-24" aria-labelledby="work-title">
+      <div class="max-w-7xl mx-auto">
+        <h2 id="work-title" class="text-3xl md:text-4xl font-signika font-bold mb-8">Engineering Work</h2>
+        <article class="showcase-card showcase-content experience-card">
+          <p class="showcase-kicker">Myrtle.ai · Machine Learning Engineer</p>
+          <h3 class="text-2xl md:text-4xl font-signika font-bold text-gray-900 mb-3">Streaming speech recognition</h3>
+          <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-3xl mb-5">
+            I work on getting speech recognition models to run in real time, from deploying models on FPGA-based systems to testing streaming behaviour and measuring inference performance.
+          </p>
+          <a class="showcase-link" href="https://caiman-asr.myrtle.ai/">CAIMAN-ASR documentation</a>
+        </article>
+      </div>
+    </section>
+
     <!-- Featured Work Section -->
     <section id="projects" class="py-20 px-8 md:px-16 bg-gradient-to-b from-gray-50 via-white to-gray-50">
       <div class="max-w-7xl mx-auto">
@@ -296,21 +388,28 @@
         
         <div class="space-y-12">
           <!-- Project 1: When Guardrails Redirect -->
-          <article class="project-card rounded-2xl shadow-xl p-6 md:p-10 bg-white fade-in">
-            <h3 class="text-xl md:text-2xl font-signika font-bold mb-3 text-gray-900">
-              When Guardrails Redirect
-            </h3>
-            <p class="text-gray-700 mb-5 leading-relaxed">
-              We study how constraints on tool arguments change what actions language-model agents take.
-            </p>
-            <div class="flex flex-wrap gap-x-6 gap-y-2">
-              <a href="https://rainiver.github.io/when-guardrails-redirect/" class="text-blue-600 hover:text-blue-800 font-medium">
-                Project and paper
-              </a>
-              <a href="https://github.com/Rainiver/when-guardrails-redirect" class="text-blue-600 hover:text-blue-800 font-medium">
-                Code and data
-              </a>
+          <article class="showcase-card">
+            <div class="showcase-content research-header">
+              <p class="showcase-kicker">NeurIPS 2026 · Trustworthy AI for Good Workshop</p>
+              <h3 class="text-3xl md:text-5xl font-signika font-bold mb-4 text-gray-900">
+                When Guardrails Redirect
+              </h3>
+              <p class="text-base md:text-lg text-gray-700 leading-relaxed max-w-3xl mb-6">
+                Blocking a requested tool action can lead an AI agent to act on something else. We tested where that happens across three benchmarks and studied how response options change the outcome.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <a href="https://rainiver.github.io/when-guardrails-redirect/" class="showcase-link primary">Project and paper</a>
+                <a href="https://github.com/Rainiver/when-guardrails-redirect" class="showcase-link">Code and data</a>
+              </div>
             </div>
+            <figure class="showcase-figure">
+              <a href="https://rainiver.github.io/when-guardrails-redirect/site/figure1.png" aria-label="Open the full-size guardrail redirection figure">
+                <img src="https://rainiver.github.io/when-guardrails-redirect/site/figure1.png"
+                     alt="Two runs start from the same state. The tool rejects a cancellation of the requested order in one run. When that order is excluded in the other run, the agent cancels a different order."
+                     width="2067" height="680" loading="lazy">
+              </a>
+              <figcaption>Figure 1 from the paper illustrates how excluding the requested action can redirect an agent to another action.</figcaption>
+            </figure>
           </article>
 
           <!-- Project 2: AvatarMesh -->
