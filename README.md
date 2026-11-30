@@ -17,7 +17,6 @@ A modern personal homepage showcasing AI research, photography work, and persona
 photography-portfolio/
 ├── index.html              # Landing page (homepage)
 ├── main.html               # Personal homepage
-├── cv.html                 # CV page
 ├── photography.html        # Photography portfolio
 ├── dist/                   # Compiled CSS and JS files
 ├── assets/                 # Photography images
@@ -26,8 +25,7 @@ photography-portfolio/
 │   └── portraits/         # Portrait photography
 ├── profile/               # Personal profile files
 │   ├── background.jpg     # Background image
-│   ├── head.jpg          # Personal avatar
-│   └── Yuhe_CV.pdf       # Personal CV
+│   └── head.jpg          # Personal avatar
 └── README.md
 ```
 
